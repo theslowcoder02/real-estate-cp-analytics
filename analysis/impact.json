@@ -1,0 +1,91 @@
+{
+ "a1": {
+  "visits_3plus": 992,
+  "target_ns": 0.2149,
+  "extra_done": 168,
+  "extra_bookings": 12.7,
+  "extra_bookings_conservative": 6.3,
+  "new_no_show_rate": 0.206,
+  "budget_short_visits": 882,
+  "budget_short_rate": 0.0227,
+  "rematch_extra_bookings": 10.6
+ },
+ "a2": {
+  "revisit_rate": 0.3042,
+  "extra_revisits": 169,
+  "uplift_pp": 0.1009,
+  "extra_bookings_full": 17.0,
+  "extra_bookings_50pct": 8.5,
+  "fb_missing": 461
+ },
+ "a3": {
+  "A_cps": 23,
+  "A_visits": 1446,
+  "A_bookings": 23,
+  "A_rate": 0.0159,
+  "EC_cps": 14,
+  "EC_visits": 322,
+  "EC_bookings": 56,
+  "EC_rate": 0.1739,
+  "zero_book_large": [
+   "CP006",
+   "CP028",
+   "CP133",
+   "CP206",
+   "CP213",
+   "CP229",
+   "CP235"
+  ],
+  "zero_book_large_visits": 443,
+  "extra_bookings_training": 24.0,
+  "extra_bookings_realloc": 4.8
+ },
+ "a4": {
+  "low_token_resolved": 41,
+  "low_token_forfeits": 18,
+  "low_rate": 0.439,
+  "high_rate": 0.2381,
+  "forfeits_avoided": 8.2,
+  "new_forfeit_rate": 0.2381,
+  "forfeited_value_lakh": 3154.5
+ },
+ "a5": {
+  "oe": {
+   "RM-01": 0.59,
+   "RM-02": 1.25,
+   "RM-03": 1.18,
+   "RM-04": 0.98,
+   "RM-05": 1.02,
+   "RM-06": 1.15,
+   "RM-07": 0.69,
+   "RM-08": 1.16,
+   "Unassigned": 0.64
+  },
+  "expected": {
+   "RM-01": 15.2,
+   "RM-02": 17.6,
+   "RM-03": 15.3,
+   "RM-04": 17.3,
+   "RM-05": 14.7,
+   "RM-06": 16.5,
+   "RM-07": 14.6,
+   "RM-08": 17.3,
+   "Unassigned": 4.7
+  },
+  "observed": {
+   "RM-07": 10,
+   "RM-02": 22,
+   "RM-01": 9,
+   "RM-03": 18,
+   "RM-08": 20,
+   "RM-04": 17,
+   "Unassigned": 3,
+   "RM-06": 19,
+   "RM-05": 15
+  },
+  "rm_gap_bookings": 10.7,
+  "pending": 29,
+  "pending_over45": 7,
+  "pending_value_lakh": 2841.6
+ }
+}
